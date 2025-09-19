@@ -1,0 +1,51 @@
+/* CONTENEDOR DEL FORMULARIO */
+.movie-form {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+
+/* TÍTULO */
+.form-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #059669; 
+  margin-bottom: 1rem;
+}
+
+/* CAMPOS */
+.movie-form input {
+  width: 100%;
+  margin-bottom: 0.8rem;
+  padding: 0.7rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.movie-form input:focus {
+  border-color: #2563eb; 
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.3);
+}
+
+/* BOTÓN AGREGAR */
+.btn-add {
+  background: linear-gradient(to right, #059669, #2563eb, #facc15);
+  border: none;
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 8px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-add:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
